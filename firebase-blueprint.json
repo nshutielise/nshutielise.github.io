@@ -1,0 +1,295 @@
+{
+  "entities": {
+    "ProfileSettings": {
+      "title": "ProfileSettings",
+      "description": "Public portfolio profile and editable About Me configuration for Elisé Nshuti.",
+      "type": "object",
+      "properties": {
+        "ownerUid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the portfolio owner.",
+          "maxLength": 128
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Display name of the portfolio owner.",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "headline": {
+          "type": "string",
+          "description": "Professional headline / role positioning.",
+          "minLength": 4,
+          "maxLength": 240
+        },
+        "tagline": {
+          "type": "string",
+          "description": "Short hero value proposition statement.",
+          "minLength": 4,
+          "maxLength": 280
+        },
+        "aboutMe": {
+          "type": "string",
+          "description": "Editable About Me / Professional Summary narrative.",
+          "minLength": 20,
+          "maxLength": 4000
+        },
+        "availabilityText": {
+          "type": "string",
+          "description": "Current consulting or advisory availability status.",
+          "maxLength": 200
+        },
+        "location": {
+          "type": "string",
+          "description": "City and country.",
+          "maxLength": 120
+        },
+        "publicEmail": {
+          "type": "string",
+          "description": "Public business inquiry email.",
+          "maxLength": 160
+        },
+        "publicPhone": {
+          "type": "string",
+          "description": "Public business inquiry phone.",
+          "maxLength": 60
+        },
+        "cvUrl": {
+          "type": "string",
+          "description": "Path or URL to the latest CV document.",
+          "maxLength": 500
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update."
+        }
+      },
+      "required": [
+        "ownerUid",
+        "fullName",
+        "headline",
+        "tagline",
+        "aboutMe",
+        "updatedAt"
+      ]
+    },
+    "ProjectItem": {
+      "title": "ProjectItem",
+      "description": "Featured data engineering, BI, AI, or geospatial portfolio project.",
+      "type": "object",
+      "properties": {
+        "ownerUid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1000
+        },
+        "category": {
+          "type": "string",
+          "enum": ["data-science", "business-intelligence", "geospatial", "ai-architecture"],
+          "maxLength": 40
+        },
+        "techStack": {
+          "type": "array",
+          "description": "Up to 10 technologies used in the project."
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "liveUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "repoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "sortOrder": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerUid",
+        "title",
+        "summary",
+        "category",
+        "techStack",
+        "sortOrder",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ArticleItem": {
+      "title": "ArticleItem",
+      "description": "Featured Medium essay, LinkedIn engineering article, or policy brief.",
+      "type": "object",
+      "properties": {
+        "ownerUid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 180
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 800
+        },
+        "platform": {
+          "type": "string",
+          "enum": ["Medium", "LinkedIn", "Policy Brief"],
+          "maxLength": 40
+        },
+        "category": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "publishedLabel": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "sortOrder": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerUid",
+        "title",
+        "summary",
+        "platform",
+        "category",
+        "publishedLabel",
+        "url",
+        "sortOrder",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ExperienceItem": {
+      "title": "ExperienceItem",
+      "description": "Professional or research CV entry.",
+      "type": "object",
+      "properties": {
+        "ownerUid": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "role": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "organization": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "period": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "section": {
+          "type": "string",
+          "enum": ["professional", "research"],
+          "maxLength": 24
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "highlights": {
+          "type": "array",
+          "description": "Up to 8 bullet highlights."
+        },
+        "sortOrder": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerUid",
+        "role",
+        "organization",
+        "period",
+        "section",
+        "highlights",
+        "sortOrder",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/portfolio/{docId}": {
+      "schema": {
+        "$ref": "#/entities/ProfileSettings"
+      },
+      "description": "Singleton profile document (`profile`) storing editable About Me and hero metadata."
+    },
+    "/projects/{projectId}": {
+      "schema": {
+        "$ref": "#/entities/ProjectItem"
+      },
+      "description": "Portfolio project entries displayed on the public portal and managed by the admin."
+    },
+    "/articles/{articleId}": {
+      "schema": {
+        "$ref": "#/entities/ArticleItem"
+      },
+      "description": "Medium articles, policy briefs, and technical essays."
+    },
+    "/experiences/{experienceId}": {
+      "schema": {
+        "$ref": "#/entities/ExperienceItem"
+      },
+      "description": "Editable CV work and research experience records."
+    }
+  }
+}

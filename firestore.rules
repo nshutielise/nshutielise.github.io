@@ -1,0 +1,207 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Health check document for startup connectivity verification
+    match /test/connection {
+      allow get: if true;
+      allow list, write: if false;
+    }
+
+    // Core Primitives
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedAdmin() {
+      return isSignedIn()
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'enshuti01@gmail.com';
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // Validation Blueprints
+    function isValidProfile(data) {
+      return data.keys().hasAll([
+          'ownerUid', 'fullName', 'headline', 'tagline', 'aboutMe', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerUid', 'fullName', 'headline', 'tagline', 'aboutMe',
+          'availabilityText', 'location', 'publicEmail', 'publicPhone', 'cvUrl', 'updatedAt'
+        ])
+        && data.ownerUid is string && data.ownerUid == request.auth.uid && data.ownerUid.size() <= 128
+        && data.fullName is string && data.fullName.size() >= 2 && data.fullName.size() <= 120
+        && data.headline is string && data.headline.size() >= 4 && data.headline.size() <= 240
+        && data.tagline is string && data.tagline.size() >= 4 && data.tagline.size() <= 280
+        && data.aboutMe is string && data.aboutMe.size() >= 20 && data.aboutMe.size() <= 4000
+        && (!('availabilityText' in data) || (data.availabilityText is string && data.availabilityText.size() <= 200))
+        && (!('location' in data) || (data.location is string && data.location.size() <= 120))
+        && (!('publicEmail' in data) || (data.publicEmail is string && data.publicEmail.size() <= 160))
+        && (!('publicPhone' in data) || (data.publicPhone is string && data.publicPhone.size() <= 60))
+        && (!('cvUrl' in data) || (data.cvUrl is string && data.cvUrl.size() <= 500))
+        && data.updatedAt == request.time;
+    }
+
+    function isValidProject(data) {
+      return data.keys().hasAll([
+          'ownerUid', 'title', 'summary', 'category', 'techStack', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerUid', 'title', 'summary', 'category', 'techStack',
+          'imageUrl', 'liveUrl', 'repoUrl', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerUid is string && data.ownerUid == request.auth.uid && data.ownerUid.size() <= 128
+        && data.title is string && data.title.size() >= 2 && data.title.size() <= 140
+        && data.summary is string && data.summary.size() >= 10 && data.summary.size() <= 1000
+        && data.category in ['data-science', 'business-intelligence', 'geospatial', 'ai-architecture']
+        && data.techStack is list && data.techStack.size() >= 1 && data.techStack.size() <= 10
+        && data.techStack[0] is string && data.techStack[0].size() <= 60
+        && (!('imageUrl' in data) || (data.imageUrl is string && data.imageUrl.size() <= 500))
+        && (!('liveUrl' in data) || (data.liveUrl is string && data.liveUrl.size() <= 500))
+        && (!('repoUrl' in data) || (data.repoUrl is string && data.repoUrl.size() <= 500))
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && data.createdAt is timestamp
+        && data.updatedAt == request.time;
+    }
+
+    function isValidArticle(data) {
+      return data.keys().hasAll([
+          'ownerUid', 'title', 'summary', 'platform', 'category', 'publishedLabel', 'url', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerUid', 'title', 'summary', 'platform', 'category', 'publishedLabel',
+          'url', 'imageUrl', 'featured', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerUid is string && data.ownerUid == request.auth.uid && data.ownerUid.size() <= 128
+        && data.title is string && data.title.size() >= 2 && data.title.size() <= 180
+        && data.summary is string && data.summary.size() >= 10 && data.summary.size() <= 800
+        && data.platform in ['Medium', 'LinkedIn', 'Policy Brief']
+        && data.category is string && data.category.size() >= 2 && data.category.size() <= 60
+        && data.publishedLabel is string && data.publishedLabel.size() >= 2 && data.publishedLabel.size() <= 40
+        && data.url is string && data.url.size() >= 5 && data.url.size() <= 500
+        && (!('imageUrl' in data) || (data.imageUrl is string && data.imageUrl.size() <= 500))
+        && (!('featured' in data) || data.featured is bool)
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && data.createdAt is timestamp
+        && data.updatedAt == request.time;
+    }
+
+    function isValidExperience(data) {
+      return data.keys().hasAll([
+          'ownerUid', 'role', 'organization', 'period', 'section', 'highlights', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerUid', 'role', 'organization', 'period', 'section',
+          'summary', 'highlights', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerUid is string && data.ownerUid == request.auth.uid && data.ownerUid.size() <= 128
+        && data.role is string && data.role.size() >= 2 && data.role.size() <= 160
+        && data.organization is string && data.organization.size() >= 2 && data.organization.size() <= 160
+        && data.period is string && data.period.size() >= 2 && data.period.size() <= 80
+        && data.section in ['professional', 'research']
+        && (!('summary' in data) || (data.summary is string && data.summary.size() <= 600))
+        && data.highlights is list && data.highlights.size() >= 1 && data.highlights.size() <= 8
+        && data.highlights[0] is string && data.highlights[0].size() <= 500
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && data.createdAt is timestamp
+        && data.updatedAt == request.time;
+    }
+
+    // Portfolio Profile Document (/portfolio/profile)
+    match /portfolio/{docId} {
+      allow get: if isValidId(docId) && docId == 'profile';
+      allow list: if false;
+      allow create: if isVerifiedAdmin()
+        && isValidId(docId)
+        && docId == 'profile'
+        && isValidProfile(incoming());
+      allow update: if isVerifiedAdmin()
+        && isValidId(docId)
+        && docId == 'profile'
+        && isValidProfile(incoming())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'fullName', 'headline', 'tagline', 'aboutMe',
+          'availabilityText', 'location', 'publicEmail', 'publicPhone', 'cvUrl', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    // Projects Collection
+    match /projects/{projectId} {
+      allow get: if isValidId(projectId);
+      allow list: if resource.data.sortOrder >= 0;
+      allow create: if isVerifiedAdmin()
+        && isValidId(projectId)
+        && isValidProject(incoming())
+        && incoming().createdAt == request.time;
+      allow update: if isVerifiedAdmin()
+        && isValidId(projectId)
+        && isValidProject(incoming())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'summary', 'category', 'techStack',
+          'imageUrl', 'liveUrl', 'repoUrl', 'sortOrder', 'updatedAt'
+        ]);
+      allow delete: if isVerifiedAdmin() && isValidId(projectId);
+    }
+
+    // Articles & Medium Insights Collection
+    match /articles/{articleId} {
+      allow get: if isValidId(articleId);
+      allow list: if resource.data.sortOrder >= 0;
+      allow create: if isVerifiedAdmin()
+        && isValidId(articleId)
+        && isValidArticle(incoming())
+        && incoming().createdAt == request.time;
+      allow update: if isVerifiedAdmin()
+        && isValidId(articleId)
+        && isValidArticle(incoming())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'summary', 'platform', 'category', 'publishedLabel',
+          'url', 'imageUrl', 'featured', 'sortOrder', 'updatedAt'
+        ]);
+      allow delete: if isVerifiedAdmin() && isValidId(articleId);
+    }
+
+    // CV Experience Collection
+    match /experiences/{experienceId} {
+      allow get: if isValidId(experienceId);
+      allow list: if resource.data.sortOrder >= 0;
+      allow create: if isVerifiedAdmin()
+        && isValidId(experienceId)
+        && isValidExperience(incoming())
+        && incoming().createdAt == request.time;
+      allow update: if isVerifiedAdmin()
+        && isValidId(experienceId)
+        && isValidExperience(incoming())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'role', 'organization', 'period', 'section',
+          'summary', 'highlights', 'sortOrder', 'updatedAt'
+        ]);
+      allow delete: if isVerifiedAdmin() && isValidId(experienceId);
+    }
+  }
+}
