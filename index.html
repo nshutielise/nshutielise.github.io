@@ -28,29 +28,29 @@
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-700 selection:text-white">
     <div class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
-      <!-- Top Navigation Bar (Strict 3-Zone Contract) -->
-      <header class="sticky top-0 z-40 bg-slate-50/90 backdrop-blur-md border-b border-slate-200">
-        <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between gap-8">
+      <!-- Top Navigation Bar -->
+      <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-[1200px] mx-auto px-6 h-[72px] flex items-center justify-between gap-8">
           <a
             href="#home"
-            class="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-blue-700 rounded"
+            class="font-display text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-blue-700 rounded"
           >
             Elisé Nshuti
           </a>
 
-          <nav class="hidden md:flex items-center gap-7" aria-label="Primary">
-            <a href="#about" class="text-sm font-medium text-slate-600 hover:text-slate-900 hover:underline underline-offset-4 decoration-blue-700 transition-colors whitespace-nowrap shrink-0">About</a>
-            <a href="#experience" class="text-sm font-medium text-slate-600 hover:text-slate-900 hover:underline underline-offset-4 decoration-blue-700 transition-colors whitespace-nowrap shrink-0">Experience</a>
-            <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-slate-900 hover:underline underline-offset-4 decoration-blue-700 transition-colors whitespace-nowrap shrink-0">Projects</a>
-            <a href="#writing" class="text-sm font-medium text-slate-600 hover:text-slate-900 hover:underline underline-offset-4 decoration-blue-700 transition-colors whitespace-nowrap shrink-0">Writing</a>
-            <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-slate-900 hover:underline underline-offset-4 decoration-blue-700 transition-colors whitespace-nowrap shrink-0">Contact</a>
+          <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+            <a href="#about" data-nav-link class="text-sm font-medium text-slate-600 hover:text-blue-700 transition-colors whitespace-nowrap shrink-0">About</a>
+            <a href="#experience" data-nav-link class="text-sm font-medium text-slate-600 hover:text-blue-700 transition-colors whitespace-nowrap shrink-0">Experience</a>
+            <a href="#projects" data-nav-link class="text-sm font-medium text-slate-600 hover:text-blue-700 transition-colors whitespace-nowrap shrink-0">Projects</a>
+            <a href="#writing" data-nav-link class="text-sm font-medium text-slate-600 hover:text-blue-700 transition-colors whitespace-nowrap shrink-0">Writing</a>
+            <a href="#contact" data-nav-link class="text-sm font-medium text-slate-600 hover:text-blue-700 transition-colors whitespace-nowrap shrink-0">Contact</a>
           </nav>
 
           <div class="flex items-center gap-3 shrink-0">
             <button
               type="button"
               data-open-cv
-              class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+              class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
             >
               View CV
             </button>
@@ -60,7 +60,7 @@
               type="button"
               aria-label="Open navigation menu"
               aria-expanded="false"
-              class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-700 hover:bg-slate-200/70 transition-colors cursor-pointer"
+              class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
             >
               <svg id="mobile-menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="4" x2="20" y1="12" y2="12"></line>
@@ -75,56 +75,46 @@
           </div>
         </div>
 
-        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 py-4 space-y-2">
-          <a href="#about" class="mobile-nav-link block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700">About</a>
-          <a href="#experience" class="mobile-nav-link block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700">Experience</a>
-          <a href="#projects" class="mobile-nav-link block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700">Projects</a>
-          <a href="#writing" class="mobile-nav-link block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700">Writing</a>
-          <a href="#contact" class="mobile-nav-link block py-2.5 text-sm font-medium text-slate-700 hover:text-blue-700">Contact</a>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-6 py-4 space-y-1.5">
+          <a href="#about" class="mobile-nav-link block py-2.5 text-base font-medium text-slate-700 hover:text-blue-700">About</a>
+          <a href="#experience" class="mobile-nav-link block py-2.5 text-base font-medium text-slate-700 hover:text-blue-700">Experience</a>
+          <a href="#projects" class="mobile-nav-link block py-2.5 text-base font-medium text-slate-700 hover:text-blue-700">Projects</a>
+          <a href="#writing" class="mobile-nav-link block py-2.5 text-base font-medium text-slate-700 hover:text-blue-700">Writing</a>
+          <a href="#contact" class="mobile-nav-link block py-2.5 text-base font-medium text-slate-700 hover:text-blue-700">Contact</a>
           <button
             type="button"
             data-open-cv
-            class="w-full mt-2 px-4 py-2.5 text-sm font-semibold text-white bg-blue-700 rounded-lg hover:bg-blue-800 transition-colors cursor-pointer"
+            class="w-full mt-2 px-5 py-3 text-sm font-semibold text-white bg-blue-700 rounded-lg hover:bg-blue-800 transition-colors cursor-pointer"
           >
-            View CV
+            View CV (PDF)
           </button>
         </div>
       </header>
 
       <main class="flex-1">
         <!-- Hero Section -->
-        <section id="home" class="pt-14 pb-16 md:pt-20 md:pb-24 border-b border-slate-200 bg-slate-50">
+        <section id="home" class="py-16 md:py-24 border-b border-slate-200 bg-slate-50">
           <div class="max-w-[1200px] mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-              <div class="lg:col-span-7 flex flex-col justify-between py-2">
-                <div>
-                  <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-mono text-slate-600 mb-6">
-                    <span class="inline-flex items-center gap-1.5">
-                      <svg class="w-3.5 h-3.5 text-blue-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
-                        <circle cx="12" cy="10" r="3"></circle>
-                      </svg>
-                      Kigali, Rwanda
-                    </span>
-                    <span aria-hidden="true">·</span>
-                    <span>Available for Data Architecture, GeoAI &amp; Governed AI Advisory</span>
-                  </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+              <div class="lg:col-span-7 space-y-6">
+                <p class="text-sm font-medium text-blue-700">
+                  Hello, I’m Elisé Nshuti · Kigali, Rwanda
+                </p>
 
-                  <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-semibold tracking-tight text-slate-900 leading-[1.08] mb-6">
-                    Data Architect, GeoAI &amp; Governed AI Systems
-                  </h1>
+                <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-semibold tracking-tight text-slate-900 leading-[1.1]">
+                  Data Architect, GeoAI &amp; Governed AI Systems
+                </h1>
 
-                  <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mb-8">
-                    Designing governed data infrastructure, sovereign utility platforms, and practical geospatial intelligence for government, energy, and business.
-                  </p>
-                </div>
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                  I design governed data infrastructure, sovereign utility platforms, and practical geospatial intelligence for government, energy, and business—bridging hands-on electricity grid engineering with modern data &amp; AI systems.
+                </p>
 
-                <div class="flex flex-wrap items-center gap-4">
+                <div class="flex flex-wrap items-center gap-4 pt-2">
                   <a
                     href="#contact"
-                    class="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                   >
-                    Start a Conversation
+                    Get in Touch
                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                       <path d="M5 12h14"></path>
                       <path d="m12 5 7 7-7 7"></path>
@@ -134,29 +124,36 @@
                   <button
                     type="button"
                     data-open-cv
-                    class="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-slate-800 bg-white border border-slate-300 hover:border-slate-400 hover:bg-slate-100/60 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                    class="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-slate-800 bg-white border border-slate-300 hover:border-slate-400 hover:bg-slate-100 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
                   >
                     <svg class="w-4 h-4 text-slate-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                       <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                       <polyline points="7 10 12 15 17 10"></polyline>
                       <line x1="12" x2="12" y1="15" y2="3"></line>
                     </svg>
-                    Curriculum Vitae (PDF)
+                    View My CV (PDF)
                   </button>
+
+                  <a
+                    href="#projects"
+                    class="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-slate-600 hover:text-blue-700 transition-colors whitespace-nowrap"
+                  >
+                    Explore Projects →
+                  </a>
                 </div>
               </div>
 
               <div class="lg:col-span-5">
-                <div class="h-full min-h-[340px] lg:min-h-[420px] rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 relative">
+                <div class="aspect-[4/4.3] max-w-md mx-auto lg:max-w-none rounded-2xl overflow-hidden bg-slate-200 border border-slate-200 relative shadow-sm">
                   <img
                     src="./assets/aistudio/Nshuti_Profile_Photo_d29ad038.jpg"
                     alt="Elisé Nshuti — Data Architect and GeoAI Practitioner"
                     referrerPolicy="no-referrer"
                     class="w-full h-full object-cover object-top"
                   />
-                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-transparent p-6">
-                    <p class="font-display text-lg font-semibold text-white">Elisé Nshuti</p>
-                    <p class="text-xs text-slate-200 mt-0.5">
+                  <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-transparent p-6">
+                    <p class="font-display text-xl font-semibold text-white">Elisé Nshuti</p>
+                    <p class="text-sm text-slate-200 mt-0.5">
                       MSc Information Technology · Carnegie Mellon University Africa
                     </p>
                   </div>
@@ -169,30 +166,29 @@
         <!-- About & Core Areas of Expertise -->
         <section id="about" class="py-20 md:py-24 bg-white border-b border-slate-200">
           <div class="max-w-[1200px] mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
-              <div class="lg:col-span-5">
-                <p class="text-xs font-mono text-blue-700 tracking-wide mb-4">
-                  Profile &amp; Philosophy
-                </p>
-                <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight mb-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+              <div class="lg:col-span-5 space-y-5">
+                <p class="text-sm font-medium text-blue-700">About Me</p>
+                <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 leading-tight">
                   From power lines to governed data platforms.
                 </h2>
                 <p class="text-base text-slate-600 leading-[1.75]">
-                  Data architecture and AI systems practitioner designing governed data infrastructure and practical geospatial solutions for government, energy, and business. Co-architected Rwanda Space Agency’s live national geospatial data-sharing platform, co-developed its governance framework, and support implementation of its governed AI layer. Designed architecture for a sovereign utility data platform and managed a software development team on a UK-funded energy research project. Combines an MSc in Information Technology from Carnegie Mellon University Africa with six years of hands-on electricity infrastructure experience, focused on organizational AI readiness, data quality, metadata, controlled access, reliable agent architecture, and model evaluation.
+                  I am a data architecture and AI systems practitioner designing governed data infrastructure and practical geospatial solutions for government, energy, and business. I co-architected Rwanda Space Agency’s live national geospatial data-sharing platform, co-developed its governance framework, and support implementation of its governed AI layer.
+                </p>
+                <p class="text-base text-slate-600 leading-[1.75]">
+                  Previously, I designed architecture for a sovereign utility data platform and managed a software development team on a UK-funded energy research project. Combining an MSc in Information Technology from Carnegie Mellon University Africa with six years of hands-on electricity infrastructure experience, my focus is organizational AI readiness—data quality, metadata, controlled access, reliable agent architecture, and model evaluation.
                 </p>
               </div>
 
               <div class="lg:col-span-7">
-                <p class="text-xs font-mono text-slate-500 mb-4">
-                  Core Areas of Expertise
-                </p>
+                <p class="text-sm font-medium text-slate-500 mb-4">Core Areas of Expertise</p>
                 <div class="divide-y divide-slate-200 border-t border-b border-slate-200">
                   <div class="py-5 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 items-baseline">
                     <div class="sm:col-span-5 flex items-baseline gap-3">
                       <span class="font-mono text-xs text-blue-700 tabular-nums shrink-0">01.</span>
                       <h3 class="font-display text-base font-semibold text-slate-900">Data Architecture &amp; Engineering</h3>
                     </div>
-                    <p class="sm:col-span-7 text-sm text-slate-600 leading-relaxed">
+                    <p class="sm:col-span-7 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                       Solution design, ETL/ELT pipelines, data warehouses, spatial databases, interoperable APIs, and auditable workflows.
                     </p>
                   </div>
@@ -202,7 +198,7 @@
                       <span class="font-mono text-xs text-blue-700 tabular-nums shrink-0">02.</span>
                       <h3 class="font-display text-base font-semibold text-slate-900">Data Governance &amp; AI-Ready Data</h3>
                     </div>
-                    <p class="sm:col-span-7 text-sm text-slate-600 leading-relaxed">
+                    <p class="sm:col-span-7 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                       Governance frameworks, metadata cataloguing via OpenMetadata, classification, tiered access controls, data quality, and provenance.
                     </p>
                   </div>
@@ -212,7 +208,7 @@
                       <span class="font-mono text-xs text-blue-700 tabular-nums shrink-0">03.</span>
                       <h3 class="font-display text-base font-semibold text-slate-900">Governed Agentic AI</h3>
                     </div>
-                    <p class="sm:col-span-7 text-sm text-slate-600 leading-relaxed">
+                    <p class="sm:col-span-7 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                       Metadata-driven context, approved data access through APIs, tool calling, Model Context Protocol (MCP), open-weight models, and model evaluation.
                     </p>
                   </div>
@@ -222,7 +218,7 @@
                       <span class="font-mono text-xs text-blue-700 tabular-nums shrink-0">04.</span>
                       <h3 class="font-display text-base font-semibold text-slate-900">Geospatial Intelligence (GeoAI)</h3>
                     </div>
-                    <p class="sm:col-span-7 text-sm text-slate-600 leading-relaxed">
+                    <p class="sm:col-span-7 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                       GIS architecture, spatial ETL, network modelling, accessibility analysis, power-flow readiness, and AI-enabled spatial applications.
                     </p>
                   </div>
@@ -232,7 +228,7 @@
                       <span class="font-mono text-xs text-blue-700 tabular-nums shrink-0">05.</span>
                       <h3 class="font-display text-base font-semibold text-slate-900">Applied Research &amp; Leadership</h3>
                     </div>
-                    <p class="sm:col-span-7 text-sm text-slate-600 leading-relaxed">
+                    <p class="sm:col-span-7 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                       Technical strategy, feasibility studies, engineering team coordination, stakeholder engagement, capacity building, and executive decision support.
                     </p>
                   </div>
@@ -245,23 +241,23 @@
         <!-- Curriculum Vitae: Experience, Education & Technical Stack -->
         <section id="experience" class="py-20 md:py-24 bg-slate-50 border-b border-slate-200">
           <div class="max-w-[1200px] mx-auto px-6">
-            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
               <div>
-                <p class="text-xs font-mono text-blue-700 mb-2">Curriculum Vitae</p>
+                <p class="text-sm font-medium text-blue-700 mb-2">Curriculum Vitae</p>
                 <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900">
-                  Experience, Research &amp; Technical Stack
+                  Experience, Education &amp; Skills
                 </h2>
               </div>
 
               <div class="flex flex-wrap items-center gap-3">
-                <div class="inline-flex items-center gap-1 p-1 bg-slate-200/70 rounded-lg" role="tablist" aria-label="Filter experience by track">
-                  <button type="button" role="tab" aria-selected="true" data-exp-filter="all" class="exp-tab px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-white text-slate-900 shadow-sm">
+                <div class="inline-flex items-center gap-1 p-1 bg-slate-200/80 rounded-lg" role="tablist" aria-label="Filter experience by track">
+                  <button type="button" role="tab" aria-selected="true" data-exp-filter="all" class="exp-tab px-4 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-white text-slate-900 shadow-sm">
                     All Roles
                   </button>
-                  <button type="button" role="tab" aria-selected="false" data-exp-filter="professional" class="exp-tab px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
+                  <button type="button" role="tab" aria-selected="false" data-exp-filter="professional" class="exp-tab px-4 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
                     Industry &amp; Advisory
                   </button>
-                  <button type="button" role="tab" aria-selected="false" data-exp-filter="research" class="exp-tab px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
+                  <button type="button" role="tab" aria-selected="false" data-exp-filter="research" class="exp-tab px-4 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
                     Research &amp; Utility
                   </button>
                 </div>
@@ -269,9 +265,9 @@
                 <button
                   type="button"
                   data-open-cv
-                  class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-slate-800 bg-white border border-slate-300 hover:border-slate-400 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                  class="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-slate-800 bg-white border border-slate-300 hover:border-slate-400 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                 >
-                  <svg class="w-3.5 h-3.5 text-blue-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg class="w-4 h-4 text-blue-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
                     <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
                     <path d="M10 9H8"></path>
@@ -283,146 +279,130 @@
               </div>
             </div>
 
-            <div class="divide-y divide-slate-200 border-t border-b border-slate-200 bg-white rounded-2xl border px-6 sm:px-8">
-              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8" data-exp-section="professional">
+            <div class="divide-y divide-slate-200 border border-slate-200 bg-white rounded-2xl px-6 sm:px-8">
+              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10" data-exp-section="professional">
                 <div class="lg:col-span-4">
                   <p class="font-mono text-xs text-slate-500 tabular-nums mb-1.5">
-                    Aug 2025 – Present <span aria-hidden="true">·</span> Professional
+                    Aug 2025 – Present · Professional
                   </p>
-                  <h3 class="font-display text-lg font-semibold text-slate-900">Consulting Data Scientist</h3>
-                  <p class="text-sm font-medium text-blue-700 mt-1">71point4, Kigali</p>
-                  <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                  <h3 class="font-display text-xl font-semibold text-slate-900">Consulting Data Scientist</h3>
+                  <p class="text-sm font-semibold text-blue-700 mt-1">71point4, Kigali</p>
+                  <p class="text-sm text-slate-500 mt-2 leading-relaxed">
                     Data and technology consultancy serving government, development-finance, and private-sector clients across Africa.
                   </p>
                 </div>
                 <div class="lg:col-span-8">
-                  <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                  <ul class="space-y-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Rwanda Space Agency (National Geospatial Data-Sharing Platform): Co-architected and supported deployment of the national portal, enabling public catalogue browsing, open-data downloads, and restricted-data requests.</span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span><strong class="font-semibold text-slate-900">Rwanda Space Agency (National Geospatial Portal):</strong> Co-architected and supported deployment enabling public catalogue browsing, open-data downloads, and restricted-data requests.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Co-wrote the data governance framework and operationalized it through OpenMetadata, public/institutional access tiers, and tiered API keys; support implementation of a governed AI layer using approved, catalogued data.</span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span><strong class="font-semibold text-slate-900">Data Governance &amp; Governed AI:</strong> Co-wrote the governance framework and operationalized it through OpenMetadata, tiered API keys, and controlled services for a governed AI layer; trained interns and briefed senior leadership.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Established a Docker training environment, trained data governance interns, and presented the platform to the CEO and senior leadership through a demo and technical workshop.</span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span><strong class="font-semibold text-slate-900">Future Dynamic Innovations (Efashe Fintech):</strong> Co-built a Kedro ETL pipeline into a ClickHouse warehouse catalogued in OpenMetadata, powering Apache Superset dashboards on customers, payments, and lending.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Future Dynamic Innovations (FDI) — Efashe fintech analytics: Co-built a Kedro ETL pipeline into a ClickHouse warehouse catalogued in OpenMetadata, feeding Apache Superset dashboards on customers, payments, and lending.</span>
-                    </li>
-                    <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>PMO / Rwanda Cabinet — Next Trillion Dashboard (Aug 2025 – Feb 2026): Contributed to data quality analysis and preparation for the Cabinet decision-support dashboard tracking national economic ambitions.</span>
-                    </li>
-                    <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>World Bank / CGAP — Rwanda pilot (Aug – Dec 2025): Analysed BNR insurance data by gender, age segment, and insurance type to produce gender-disaggregated regulatory indicators.</span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span><strong class="font-semibold text-slate-900">PMO / Rwanda Cabinet &amp; World Bank CGAP:</strong> Prepared data quality pipelines for the Next Trillion Cabinet Dashboard and analysed BNR insurance data for gender-disaggregated regulatory indicators.</span>
                     </li>
                   </ul>
                 </div>
               </article>
 
-              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8" data-exp-section="research">
+              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10" data-exp-section="research">
                 <div class="lg:col-span-4">
                   <p class="font-mono text-xs text-slate-500 tabular-nums mb-1.5">
-                    Jun – Aug 2026 <span aria-hidden="true">·</span> Research
+                    Jun – Aug 2026 · Research
                   </p>
-                  <h3 class="font-display text-lg font-semibold text-slate-900">GIS Solution Architect / Software Development Team Manager</h3>
-                  <p class="text-sm font-medium text-blue-700 mt-1">KCRC (Consultant) — Moving Impact Project</p>
-                  <p class="text-xs text-slate-500 mt-2 leading-relaxed">
-                    Moving Impact project with Rwanda Energy Group; funded by Ayrton Fund/UKRI and sponsored by Imperial College London.
+                  <h3 class="font-display text-xl font-semibold text-slate-900">GIS Solution Architect / Software Team Manager</h3>
+                  <p class="text-sm font-semibold text-blue-700 mt-1">KCRC (Consultant) — Moving Impact Project</p>
+                  <p class="text-sm text-slate-500 mt-2 leading-relaxed">
+                    With Rwanda Energy Group; funded by Ayrton Fund/UKRI and sponsored by Imperial College London.
                   </p>
                 </div>
                 <div class="lg:col-span-8">
-                  <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                  <ul class="space-y-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Designed architecture and governance framework for the Sovereign Auditable Data Platform to support controlled, auditable utility data sharing.</span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span><strong class="font-semibold text-slate-900">Sovereign Auditable Data Platform:</strong> Designed architecture and governance framework for controlled, auditable utility data sharing.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Managed the software development team and coordinated REG synchrophasor (PMU) data capture using GitHub issues and weekly technical reviews.</span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span><strong class="font-semibold text-slate-900">Engineering Leadership &amp; PMU Capture:</strong> Managed the software development team and coordinated REG synchrophasor (PMU) data capture through GitHub workflows and weekly reviews.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Built an inspectable GIS-to-PowerFactory ETL pipeline aligned with REG reticulation standards, exporting GeoPackage, File Geodatabase, Shapefile, and GeoJSON.</span>
-                    </li>
-                    <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Audited LV segments, transformers, and customer records; scored feeder readiness for power-flow modelling with Folium maps and Quarto documentation.</span>
-                    </li>
-                    <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
-                      <span>Assessed LV, MV, and transformer data in Kigali and Musanze to confirm the project target area; conducted a three-scenario EV charging and solar PV study on a Kigali feeder.</span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span><strong class="font-semibold text-slate-900">GIS-to-PowerFactory ETL &amp; Feeder Readiness:</strong> Built an inspectable ETL pipeline aligned with REG reticulation standards, scored feeder readiness with Folium maps and Quarto documentation, and conducted a Kigali EV charging and solar PV study.</span>
                     </li>
                   </ul>
                 </div>
               </article>
 
-              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8" data-exp-section="research">
+              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10" data-exp-section="research">
                 <div class="lg:col-span-4">
                   <p class="font-mono text-xs text-slate-500 tabular-nums mb-1.5">
-                    Jun 2024 – Jul 2025 <span aria-hidden="true">·</span> Research
+                    Jun 2024 – Jul 2025 · Research
                   </p>
-                  <h3 class="font-display text-lg font-semibold text-slate-900">Graduate Research Assistant</h3>
-                  <p class="text-sm font-medium text-blue-700 mt-1">Carnegie Mellon University Africa</p>
-                  <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                  <h3 class="font-display text-xl font-semibold text-slate-900">Graduate Research Assistant</h3>
+                  <p class="text-sm font-semibold text-blue-700 mt-1">Carnegie Mellon University Africa</p>
+                  <p class="text-sm text-slate-500 mt-2 leading-relaxed">
                     Supervised by Prof. Barry Rawn on electricity distribution network analytics.
                   </p>
                 </div>
                 <div class="lg:col-span-8">
-                  <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                  <ul class="space-y-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
                       <span>Mapped and computed technical electricity distribution losses for Rwanda Energy Group (REG) using Python geospatial analysis and spatial network modeling.</span>
                     </li>
                   </ul>
                 </div>
               </article>
 
-              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8" data-exp-section="professional">
+              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10" data-exp-section="professional">
                 <div class="lg:col-span-4">
                   <p class="font-mono text-xs text-slate-500 tabular-nums mb-1.5">
-                    Aug – Dec 2024 <span aria-hidden="true">·</span> Professional
+                    Aug – Dec 2024 · Teaching
                   </p>
-                  <h3 class="font-display text-lg font-semibold text-slate-900">Teaching Assistant — Programming for Data Analytics</h3>
-                  <p class="text-sm font-medium text-blue-700 mt-1">Carnegie Mellon University Africa</p>
-                  <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                  <h3 class="font-display text-xl font-semibold text-slate-900">Teaching Assistant — Programming for Data Analytics</h3>
+                  <p class="text-sm font-semibold text-blue-700 mt-1">Carnegie Mellon University Africa</p>
+                  <p class="text-sm text-slate-500 mt-2 leading-relaxed">
                     Supervised by Prof. George Okeyo.
                   </p>
                 </div>
                 <div class="lg:col-span-8">
-                  <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                  <ul class="space-y-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
                       <span>Supported 40 graduate students in Programming for Data Analytics through Python labs, assignment feedback, and structured office hours.</span>
                     </li>
                   </ul>
                 </div>
               </article>
 
-              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8" data-exp-section="professional">
+              <article class="exp-item py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10" data-exp-section="professional">
                 <div class="lg:col-span-4">
                   <p class="font-mono text-xs text-slate-500 tabular-nums mb-1.5">
-                    Oct 2016 – Dec 2022 <span aria-hidden="true">·</span> Professional
+                    Oct 2016 – Dec 2022 · Infrastructure
                   </p>
-                  <h3 class="font-display text-lg font-semibold text-slate-900">Electrical Engineer (Lineman / Electrician)</h3>
-                  <p class="text-sm font-medium text-blue-700 mt-1">Rwanda Energy Group (REG / EUCL)</p>
-                  <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                  <h3 class="font-display text-xl font-semibold text-slate-900">Electrical Engineer (Lineman / Electrician)</h3>
+                  <p class="text-sm font-semibold text-blue-700 mt-1">Rwanda Energy Group (REG / EUCL)</p>
+                  <p class="text-sm text-slate-500 mt-2 leading-relaxed">
                     Hands-on electricity distribution infrastructure and field GIS operations.
                   </p>
                 </div>
                 <div class="lg:col-span-8">
-                  <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+                  <ul class="space-y-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
                       <span>Built and maintained medium- and low-voltage electricity distribution infrastructure, resolved faults, extended networks, and supported rural electrification in western Rwanda.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-slate-400 shrink-0" aria-hidden="true"></span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
                       <span>Collected field GIS data on electricity distribution networks to inform spatial asset registries and expansion planning.</span>
                     </li>
                   </ul>
@@ -434,26 +414,26 @@
             <div class="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
               <div class="lg:col-span-5 space-y-10">
                 <div>
-                  <h3 class="font-display text-xl font-semibold text-slate-900 mb-4">Education</h3>
+                  <h3 class="font-display text-2xl font-semibold text-slate-900 mb-4">Education</h3>
                   <div class="divide-y divide-slate-200 border-t border-b border-slate-200">
                     <div class="py-4 flex items-baseline justify-between gap-4">
                       <div>
-                        <p class="text-sm font-semibold text-slate-900">MSc Information Technology</p>
-                        <p class="text-xs text-slate-600 mt-0.5">Carnegie Mellon University Africa</p>
+                        <p class="text-base font-semibold text-slate-900">MSc Information Technology</p>
+                        <p class="text-sm text-slate-600 mt-0.5">Carnegie Mellon University Africa</p>
                       </div>
                       <span class="font-mono text-xs text-slate-500 tabular-nums shrink-0">2025</span>
                     </div>
                     <div class="py-4 flex items-baseline justify-between gap-4">
                       <div>
-                        <p class="text-sm font-semibold text-slate-900">BSc Information Technology</p>
-                        <p class="text-xs text-slate-600 mt-0.5">Mount Kenya University</p>
+                        <p class="text-base font-semibold text-slate-900">BSc Information Technology</p>
+                        <p class="text-sm text-slate-600 mt-0.5">Mount Kenya University</p>
                       </div>
                       <span class="font-mono text-xs text-slate-500 tabular-nums shrink-0">2022</span>
                     </div>
                     <div class="py-4 flex items-baseline justify-between gap-4">
                       <div>
-                        <p class="text-sm font-semibold text-slate-900">Advanced Diploma (A1), Electrical and Electronics Engineering</p>
-                        <p class="text-xs text-slate-600 mt-0.5">Rwanda Polytechnic</p>
+                        <p class="text-base font-semibold text-slate-900">Advanced Diploma (A1), Electrical &amp; Electronics Engineering</p>
+                        <p class="text-sm text-slate-600 mt-0.5">Rwanda Polytechnic</p>
                       </div>
                       <span class="font-mono text-xs text-slate-500 tabular-nums shrink-0">2016</span>
                     </div>
@@ -461,14 +441,14 @@
                 </div>
 
                 <div>
-                  <h3 class="font-display text-xl font-semibold text-slate-900 mb-4">Leadership &amp; Service</h3>
-                  <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                  <h3 class="font-display text-2xl font-semibold text-slate-900 mb-4">Leadership &amp; Service</h3>
+                  <ul class="space-y-3 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
                       <span>Sports and Wellness Minister (volunteer), CMU Africa Student Guild, Class of 2025 — Certificate of Appreciation.</span>
                     </li>
                     <li class="flex items-start gap-3">
-                      <span class="mt-2 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
+                      <span class="mt-2.5 w-1.5 h-1.5 rounded-full bg-blue-700 shrink-0" aria-hidden="true"></span>
                       <span>Marketplace Readiness Leadership Training Programme, CMU Africa / Redwoods Leadership, 2024.</span>
                     </li>
                   </ul>
@@ -476,29 +456,29 @@
               </div>
 
               <div class="lg:col-span-7">
-                <h3 class="font-display text-xl font-semibold text-slate-900 mb-4">Technical Skills</h3>
+                <h3 class="font-display text-2xl font-semibold text-slate-900 mb-4">Technical Toolkit</h3>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div class="bg-white border border-slate-200 rounded-xl p-5">
-                    <h4 class="font-display text-sm font-semibold text-slate-900 mb-3">Data &amp; Engineering</h4>
-                    <p class="text-xs text-slate-600 leading-relaxed">
+                  <div class="bg-white border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-display text-base font-semibold text-slate-900 mb-3">Data &amp; Engineering</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
                       Python (pandas) · R &amp; R targets · SQL · PostgreSQL / PostGIS · ClickHouse · MongoDB · Kedro · Airflow · Dagster · dbt &amp; Databricks
                     </p>
                   </div>
-                  <div class="bg-white border border-slate-200 rounded-xl p-5">
-                    <h4 class="font-display text-sm font-semibold text-slate-900 mb-3">Governance &amp; Agentic AI</h4>
-                    <p class="text-xs text-slate-600 leading-relaxed">
-                      OpenMetadata · Metadata Standards · Classification &amp; Provenance · Tiered API Keys &amp; Access · MCP &amp; Tool Calling · GPT-OSS / Qwen / Llama · Ollama &amp; Groq · Prompt Design &amp; Eval
+                  <div class="bg-white border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-display text-base font-semibold text-slate-900 mb-3">Governance &amp; Agentic AI</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                      OpenMetadata · Metadata Standards · Classification &amp; Provenance · Tiered API Keys · MCP &amp; Tool Calling · GPT-OSS / Qwen / Llama · Ollama &amp; Groq
                     </p>
                   </div>
-                  <div class="bg-white border border-slate-200 rounded-xl p-5">
-                    <h4 class="font-display text-sm font-semibold text-slate-900 mb-3">Geospatial Intelligence</h4>
-                    <p class="text-xs text-slate-600 leading-relaxed">
+                  <div class="bg-white border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-display text-base font-semibold text-slate-900 mb-3">Geospatial Intelligence</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
                       GeoPandas &amp; Shapely · NetworkX &amp; city2graph · QGIS · ArcGIS Feature Services · OpenStreetMap · Leaflet &amp; Folium · Turf.js · PowerFactory Data Prep
                     </p>
                   </div>
-                  <div class="bg-white border border-slate-200 rounded-xl p-5">
-                    <h4 class="font-display text-sm font-semibold text-slate-900 mb-3">Software &amp; Analytics</h4>
-                    <p class="text-xs text-slate-600 leading-relaxed">
+                  <div class="bg-white border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-display text-base font-semibold text-slate-900 mb-3">Software &amp; Analytics</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
                       FastAPI &amp; REST · React &amp; Vite · TypeScript / JavaScript · Docker &amp; Compose · Rocky Linux · Git / GitHub · Apache Superset · Power BI &amp; Quarto &amp; Shiny
                     </p>
                   </div>
@@ -511,31 +491,31 @@
         <!-- Featured Projects -->
         <section id="projects" class="py-20 md:py-24 bg-white border-b border-slate-200">
           <div class="max-w-[1200px] mx-auto px-6">
-            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
               <div>
-                <p class="text-xs font-mono text-blue-700 mb-2">Selected Works</p>
+                <p class="text-sm font-medium text-blue-700 mb-2">Selected Works</p>
                 <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900">
                   Featured Projects &amp; Dashboards
                 </h2>
               </div>
 
               <div class="flex flex-wrap items-center gap-1 p-1 bg-slate-100 rounded-lg" role="tablist" aria-label="Filter projects by category">
-                <button type="button" role="tab" aria-selected="true" data-proj-filter="all" class="proj-tab px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-white text-slate-900 shadow-sm">
+                <button type="button" role="tab" aria-selected="true" data-proj-filter="all" class="proj-tab px-4 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-white text-slate-900 shadow-sm">
                   All Projects
                 </button>
-                <button type="button" role="tab" aria-selected="false" data-proj-filter="geospatial" class="proj-tab px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
+                <button type="button" role="tab" aria-selected="false" data-proj-filter="geospatial" class="proj-tab px-4 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
                   Geospatial &amp; GeoAI
                 </button>
-                <button type="button" role="tab" aria-selected="false" data-proj-filter="business-intelligence" class="proj-tab px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
+                <button type="button" role="tab" aria-selected="false" data-proj-filter="business-intelligence" class="proj-tab px-4 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
                   Business Intelligence
                 </button>
-                <button type="button" role="tab" aria-selected="false" data-proj-filter="data-science" class="proj-tab px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
+                <button type="button" role="tab" aria-selected="false" data-proj-filter="data-science" class="proj-tab px-4 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900">
                   Data Science
                 </button>
               </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               <!-- Project 1 -->
               <article class="proj-card group bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between transition-shadow hover:shadow-md" data-proj-cat="geospatial">
                 <div>
@@ -546,14 +526,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Geospatial &amp; GeoAI · ArcGIS Pro · ArcGIS Online · SQL</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Geospatial &amp; GeoAI · ArcGIS Pro · SQL</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">Healthcare Power Reliability Risk Assessment</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Geospatial analysis dashboard assessing power infrastructure proximity risks across 554 healthcare facilities in Rwanda using ArcGIS and spatial network analytics.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://www.arcgis.com/apps/dashboards/1afd0c5777a74d12ab47a7563d3e9c11" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-blue-700 hover:text-blue-800 whitespace-nowrap">Live Dashboard →</a>
-                  <button type="button" data-inspect-proj data-title="Healthcare Power Reliability Risk Assessment" data-cat="Geospatial &amp; GeoAI" data-stack="ArcGIS Pro · ArcGIS Online · SQL · Spatial Analytics" data-img="./assets/aistudio/PowerHealth_6888e35d.png" data-summary="Geospatial analysis dashboard assessing power infrastructure proximity risks across 554 healthcare facilities in Rwanda using ArcGIS and spatial network analytics." data-live="https://www.arcgis.com/apps/dashboards/1afd0c5777a74d12ab47a7563d3e9c11" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="Healthcare Power Reliability Risk Assessment" data-cat="Geospatial &amp; GeoAI" data-stack="ArcGIS Pro · ArcGIS Online · SQL · Spatial Analytics" data-img="./assets/aistudio/PowerHealth_6888e35d.png" data-summary="Geospatial analysis dashboard assessing power infrastructure proximity risks across 554 healthcare facilities in Rwanda using ArcGIS and spatial network analytics." data-live="https://www.arcgis.com/apps/dashboards/1afd0c5777a74d12ab47a7563d3e9c11" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -567,14 +547,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Business Intelligence · Power BI · DAX · Power Query</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Business Intelligence · Power BI · DAX</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">Bank Loan Analytics Dashboard</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Executive BI dashboard tracking 38K+ loan applications ($47.4M funded, $58.1M received) with DTI calculations, monthly trends, and loan quality metrics using Power BI &amp; DAX.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://app.powerbi.com/view?r=eyJrIjoiNWYwMDZiZDktMjY3ZS00NjI3LWI1YTEtYWY5N2VlNmY3MmJiIiwidCI6ImUzNmVlMzhmLTkxYjgtNGRjYS05YjEzLWNhYTUzNjBjOTcxNCIsImMiOjF9" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-blue-700 hover:text-blue-800 whitespace-nowrap">Live Dashboard →</a>
-                  <button type="button" data-inspect-proj data-title="Bank Loan Analytics Dashboard" data-cat="Business Intelligence" data-stack="Power BI · DAX · Power Query · SQL" data-img="./assets/aistudio/LoanDashboard_bdfba2f5.png" data-summary="Executive BI dashboard tracking 38K+ loan applications ($47.4M funded, $58.1M received) with DTI calculations, monthly trends, and loan quality metrics using Power BI &amp; DAX." data-live="https://app.powerbi.com/view?r=eyJrIjoiNWYwMDZiZDktMjY3ZS00NjI3LWI1YTEtYWY5N2VlNmY3MmJiIiwidCI6ImUzNmVlMzhmLTkxYjgtNGRjYS05YjEzLWNhYTUzNjBjOTcxNCIsImMiOjF9" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="Bank Loan Analytics Dashboard" data-cat="Business Intelligence" data-stack="Power BI · DAX · Power Query · SQL" data-img="./assets/aistudio/LoanDashboard_bdfba2f5.png" data-summary="Executive BI dashboard tracking 38K+ loan applications ($47.4M funded, $58.1M received) with DTI calculations, monthly trends, and loan quality metrics using Power BI &amp; DAX." data-live="https://app.powerbi.com/view?r=eyJrIjoiNWYwMDZiZDktMjY3ZS00NjI3LWI1YTEtYWY5N2VlNmY3MmJiIiwidCI6ImUzNmVlMzhmLTkxYjgtNGRjYS05YjEzLWNhYTUzNjBjOTcxNCIsImMiOjF9" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -588,14 +568,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Business Intelligence · Power BI · DAX · SQL</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Business Intelligence · Power BI · SQL</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">Bank Customer Churn Analysis</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Behavioral retention study across 10,000 retail banking customers, surfacing churn risk drivers by age cohort, credit score tier, tenure, and account balance.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://app.powerbi.com/view?r=eyJrIjoiMDJlY2RiZTQtNTQ5Zi00NWY3LWFiNjgtMTU5ZmQ3NzBkOGRhIiwidCI6ImUzNmVlMzhmLTkxYjgtNGRjYS05YjEzLWNhYTUzNjBjOTcxNCIsImMiOjF9" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-blue-700 hover:text-blue-800 whitespace-nowrap">Live Dashboard →</a>
-                  <button type="button" data-inspect-proj data-title="Bank Customer Churn Analysis" data-cat="Business Intelligence" data-stack="Power BI · DAX · SQL · Customer Analytics" data-img="./assets/aistudio/customerChurn_41ee120f.png" data-summary="Behavioral retention study across 10,000 retail banking customers, surfacing churn risk drivers by age cohort, credit score tier, tenure, and account balance." data-live="https://app.powerbi.com/view?r=eyJrIjoiMDJlY2RiZTQtNTQ5Zi00NWY3LWFiNjgtMTU5ZmQ3NzBkOGRhIiwidCI6ImUzNmVlMzhmLTkxYjgtNGRjYS05YjEzLWNhYTUzNjBjOTcxNCIsImMiOjF9" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="Bank Customer Churn Analysis" data-cat="Business Intelligence" data-stack="Power BI · DAX · SQL · Customer Analytics" data-img="./assets/aistudio/customerChurn_41ee120f.png" data-summary="Behavioral retention study across 10,000 retail banking customers, surfacing churn risk drivers by age cohort, credit score tier, tenure, and account balance." data-live="https://app.powerbi.com/view?r=eyJrIjoiMDJlY2RiZTQtNTQ5Zi00NWY3LWFiNjgtMTU5ZmQ3NzBkOGRhIiwidCI6ImUzNmVlMzhmLTkxYjgtNGRjYS05YjEzLWNhYTUzNjBjOTcxNCIsImMiOjF9" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -609,14 +589,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Geospatial &amp; GeoAI · ArcGIS Pro · ArcGIS Dashboards · SQL</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Geospatial &amp; GeoAI · ArcGIS Dashboards</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">Healthy Transportation to Work Dashboard</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Spatial commuter dashboard examining transport modes, commute durations, and essential worker distribution across municipal neighborhoods.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://www.arcgis.com/apps/dashboards/14febee6a5d94c61b37ffdb17f378cc7" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-blue-700 hover:text-blue-800 whitespace-nowrap">Live Dashboard →</a>
-                  <button type="button" data-inspect-proj data-title="Healthy Transportation to Work Dashboard" data-cat="Geospatial &amp; GeoAI" data-stack="ArcGIS Pro · ArcGIS Dashboards · SQL · Urban Mobility" data-img="./assets/aistudio/TransportationToWork_e0a740da.png" data-summary="Spatial commuter dashboard examining transport modes, commute durations, and essential worker distribution across municipal neighborhoods." data-live="https://www.arcgis.com/apps/dashboards/14febee6a5d94c61b37ffdb17f378cc7" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="Healthy Transportation to Work Dashboard" data-cat="Geospatial &amp; GeoAI" data-stack="ArcGIS Pro · ArcGIS Dashboards · SQL · Urban Mobility" data-img="./assets/aistudio/TransportationToWork_e0a740da.png" data-summary="Spatial commuter dashboard examining transport modes, commute durations, and essential worker distribution across municipal neighborhoods." data-live="https://www.arcgis.com/apps/dashboards/14febee6a5d94c61b37ffdb17f378cc7" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -630,14 +610,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Geospatial &amp; GeoAI · ArcGIS StoryMaps · ArcGIS Pro · SQL</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Geospatial &amp; GeoAI · ArcGIS StoryMaps</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">Austin Health Industry Spatial Study</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Spatial analysis of home health providers, healthcare workforce concentration, sales density, and elderly/disabled demographics to guide investment and policy.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://storymaps.arcgis.com/stories/37aaff09e1e247f29638aa2d8d160522" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1 text-blue-700 hover:text-blue-800 whitespace-nowrap">Live StoryMap →</a>
-                  <button type="button" data-inspect-proj data-title="Austin Health Industry Spatial Study" data-cat="Geospatial &amp; GeoAI" data-stack="ArcGIS StoryMaps · ArcGIS Pro · GeoAnalytics · SQL" data-img="./assets/aistudio/HealthBusinessAnalytics_7bce5724.png" data-summary="Spatial analysis of home health providers, healthcare workforce concentration, sales density, and elderly/disabled demographics to guide investment and policy." data-live="https://storymaps.arcgis.com/stories/37aaff09e1e247f29638aa2d8d160522" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="Austin Health Industry Spatial Study" data-cat="Geospatial &amp; GeoAI" data-stack="ArcGIS StoryMaps · ArcGIS Pro · GeoAnalytics · SQL" data-img="./assets/aistudio/HealthBusinessAnalytics_7bce5724.png" data-summary="Spatial analysis of home health providers, healthcare workforce concentration, sales density, and elderly/disabled demographics to guide investment and policy." data-live="https://storymaps.arcgis.com/stories/37aaff09e1e247f29638aa2d8d160522" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -651,14 +631,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Data Science · Python · Pandas · Matplotlib</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Data Science · Python · Pandas</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">GDP per Capita &amp; Fertility Rates</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Cross-country statistical exploration of how economic prosperity (GDP per capita PPP) correlates with global fertility transitions.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://github.com/nshutielise/Fertility-Rate-vs-GDP-per-Capita/tree/main" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-slate-700 hover:text-slate-900 whitespace-nowrap">GitHub Repository →</a>
-                  <button type="button" data-inspect-proj data-title="GDP per Capita &amp; Fertility Rates" data-cat="Data Science" data-stack="Python · Pandas · Matplotlib · Statistics" data-img="./assets/aistudio/GDP_vs_Fertility_bd43f6b3.jpg" data-summary="Cross-country statistical exploration of how economic prosperity (GDP per capita PPP) correlates with global fertility transitions." data-repo="https://github.com/nshutielise/Fertility-Rate-vs-GDP-per-Capita/tree/main" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="GDP per Capita &amp; Fertility Rates" data-cat="Data Science" data-stack="Python · Pandas · Matplotlib · Statistics" data-img="./assets/aistudio/GDP_vs_Fertility_bd43f6b3.jpg" data-summary="Cross-country statistical exploration of how economic prosperity (GDP per capita PPP) correlates with global fertility transitions." data-repo="https://github.com/nshutielise/Fertility-Rate-vs-GDP-per-Capita/tree/main" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -672,14 +652,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Data Science · Python · Pandas · Time Series</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Data Science · Python · Time Series</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">UK Housing &amp; FTSE 100 Market Comparison</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Longitudinal comparison of UK monthly house price indices against the FTSE 100 (1991–2016), evaluating annualized returns and cyclical divergence.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://github.com/nshutielise/uk-housing-and-market-comparison" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-slate-700 hover:text-slate-900 whitespace-nowrap">GitHub Repository →</a>
-                  <button type="button" data-inspect-proj data-title="UK Housing &amp; FTSE 100 Market Comparison" data-cat="Data Science" data-stack="Python · Pandas · Time Series · Financial Analytics" data-img="./assets/aistudio/uk_stock_market_vs_house_price_d0abe99b.jpg" data-summary="Longitudinal comparison of UK monthly house price indices against the FTSE 100 (1991–2016), evaluating annualized returns and cyclical divergence." data-repo="https://github.com/nshutielise/uk-housing-and-market-comparison" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="UK Housing &amp; FTSE 100 Market Comparison" data-cat="Data Science" data-stack="Python · Pandas · Time Series · Financial Analytics" data-img="./assets/aistudio/uk_stock_market_vs_house_price_d0abe99b.jpg" data-summary="Longitudinal comparison of UK monthly house price indices against the FTSE 100 (1991–2016), evaluating annualized returns and cyclical divergence." data-repo="https://github.com/nshutielise/uk-housing-and-market-comparison" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -693,14 +673,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Data Science · Python · Seaborn · Public Health</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Data Science · Python · Seaborn</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">Global Nutrition &amp; Malnutrition Insights</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Socio-economic analysis investigating child malnutrition prevalence across income tiers and GDP per capita benchmarks worldwide.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://github.com/nshutielise/GDPperCapitalMulnitrution/tree/main" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-slate-700 hover:text-slate-900 whitespace-nowrap">GitHub Repository →</a>
-                  <button type="button" data-inspect-proj data-title="Global Nutrition &amp; Malnutrition Insights" data-cat="Data Science" data-stack="Python · Seaborn · Data Visualization · Public Health" data-img="./assets/aistudio/malnutrition__84166c3b.jpg" data-summary="Socio-economic analysis investigating child malnutrition prevalence across income tiers and GDP per capita benchmarks worldwide." data-repo="https://github.com/nshutielise/GDPperCapitalMulnitrution/tree/main" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="Global Nutrition &amp; Malnutrition Insights" data-cat="Data Science" data-stack="Python · Seaborn · Data Visualization · Public Health" data-img="./assets/aistudio/malnutrition__84166c3b.jpg" data-summary="Socio-economic analysis investigating child malnutrition prevalence across income tiers and GDP per capita benchmarks worldwide." data-repo="https://github.com/nshutielise/GDPperCapitalMulnitrution/tree/main" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
 
@@ -714,14 +694,14 @@
                     </button>
                   </div>
                   <div class="p-6">
-                    <p class="text-xs font-mono text-slate-500 mb-2">Data Science · Python · Pandas · Classification</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Data Science · Python · Classification</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 mb-2.5 leading-snug">Titanic Survival Probability Analysis</h3>
                     <p class="text-sm text-slate-600 leading-relaxed">Exploratory modeling and survival probability classification benchmark across passenger class and demographic attributes.</p>
                   </div>
                 </div>
-                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-xs font-semibold">
+                <div class="px-6 pb-6 pt-2 flex items-center gap-5 text-sm font-semibold">
                   <a href="https://github.com/nshutielise/-Titanic-Survival-Probability-Analysis" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-slate-700 hover:text-slate-900 whitespace-nowrap">GitHub Repository →</a>
-                  <button type="button" data-inspect-proj data-title="Titanic Survival Probability Analysis" data-cat="Data Science" data-stack="Python · Pandas · Classification · Statistics" data-img="./assets/aistudio/titanic_6d5fd653.jpg" data-summary="Exploratory modeling and survival probability classification benchmark across passenger class and demographic attributes." data-repo="https://github.com/nshutielise/-Titanic-Survival-Probability-Analysis" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Details</button>
+                  <button type="button" data-inspect-proj data-title="Titanic Survival Probability Analysis" data-cat="Data Science" data-stack="Python · Pandas · Classification · Statistics" data-img="./assets/aistudio/titanic_6d5fd653.jpg" data-summary="Exploratory modeling and survival probability classification benchmark across passenger class and demographic attributes." data-repo="https://github.com/nshutielise/-Titanic-Survival-Probability-Analysis" class="ml-auto text-slate-500 hover:text-slate-900 cursor-pointer whitespace-nowrap">Preview</button>
                 </div>
               </article>
             </div>
@@ -731,9 +711,9 @@
         <!-- Writing, Medium & Policy Briefs -->
         <section id="writing" class="py-20 md:py-24 bg-slate-50 border-b border-slate-200">
           <div class="max-w-[1200px] mx-auto px-6">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
               <div>
-                <p class="text-xs font-mono text-blue-700 mb-2">Publications &amp; Essays</p>
+                <p class="text-sm font-medium text-blue-700 mb-2">Publications &amp; Essays</p>
                 <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900">
                   Medium Articles &amp; Policy Briefs
                 </h2>
@@ -743,7 +723,7 @@
                 href="https://medium.com/@enshuti"
                 target="_blank"
                 rel="noreferrer"
-                class="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-slate-900 bg-white border border-slate-300 hover:border-slate-400 rounded-lg transition-colors whitespace-nowrap shrink-0 self-start sm:self-auto"
+                class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-slate-900 bg-white border border-slate-300 hover:border-slate-400 rounded-lg transition-colors whitespace-nowrap shrink-0 self-start sm:self-auto"
               >
                 Follow on Medium (@enshuti) →
               </a>
@@ -752,8 +732,8 @@
             <!-- Featured Medium Story Spotlight -->
             <article class="bg-slate-900 text-white rounded-2xl p-8 md:p-10 mb-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div class="lg:col-span-8">
-                <p class="font-mono text-xs text-blue-300 mb-3 tracking-wide">
-                  Medium · Career &amp; Energy Systems · Featured on Medium
+                <p class="text-xs font-medium text-blue-300 mb-3 tracking-wide">
+                  Medium · Career &amp; Energy Systems · Featured Story
                 </p>
                 <h3 class="font-display text-2xl sm:text-3xl font-semibold leading-tight text-white mb-4">
                   Transformative Journey: A Lineman’s Journey to the World-Class Education at Carnegie Mellon University (CMU) -Africa
@@ -763,44 +743,34 @@
                 </p>
                 <div class="flex flex-wrap items-center gap-5">
                   <a
-                    href="https://medium.com/@enshuti/transformative-journey-a-linemans-journey-to-the-world-class-education-at-cmu-africa-055375d83626"
-                    target="_blank"
-                    rel="noreferrer"
-                    class="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold text-slate-900 bg-white hover:bg-slate-100 rounded-lg transition-colors whitespace-nowrap"
-                  >
-                    Read Featured Medium Story →
-                  </a>
-                  <a
                     href="https://medium.com/@enshuti"
                     target="_blank"
                     rel="noreferrer"
-                    class="text-xs font-medium text-slate-300 hover:text-white underline underline-offset-4"
+                    class="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-slate-900 bg-white hover:bg-slate-100 rounded-lg transition-colors whitespace-nowrap"
                   >
-                    Browse all articles on medium.com/@enshuti
+                    Read on Medium (@enshuti) →
                   </a>
                 </div>
               </div>
 
-              <div class="lg:col-span-4 border-t lg:border-t-0 lg:border-l border-slate-800 pt-6 lg:pt-0 lg:pl-8 space-y-4">
-                <div>
-                  <p class="font-mono text-xs text-slate-400">Author Profile</p>
-                  <p class="font-display text-lg font-semibold text-white mt-1">Nshuti Elisé, MSc</p>
-                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">
-                    Writing on Medium about transitioning from 6 years on Rwanda’s power grid to Data Architecture, Applied AI, and Geospatial Systems.
-                  </p>
-                </div>
+              <div class="lg:col-span-4 border-t lg:border-t-0 lg:border-l border-slate-800 pt-6 lg:pt-0 lg:pl-8 space-y-3">
+                <p class="text-xs font-mono text-slate-400">Author Profile</p>
+                <p class="font-display text-xl font-semibold text-white">Nshuti Elisé, MSc</p>
+                <p class="text-sm text-slate-300 leading-relaxed">
+                  Writing on Medium about transitioning from 6 years on Rwanda’s power grid to Data Architecture, Applied AI, and Geospatial Systems.
+                </p>
               </div>
             </article>
 
             <!-- Secondary Publications Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
               <article class="group bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between transition-shadow hover:shadow-md">
                 <div>
                   <div class="aspect-[16/9] bg-slate-100 overflow-hidden border-b border-slate-200">
                     <img src="./assets/aistudio/blog1_3bd0e0fe.png" alt="Cost Analysis &amp; Architectural Decisions in an End-to-End Streaming Data Engineering Project" referrerPolicy="no-referrer" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
                   </div>
                   <div class="p-6">
-                    <p class="font-mono text-xs text-slate-500 mb-2">LinkedIn · Data Engineering · July 2025</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">LinkedIn · Data Engineering · July 2025</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 leading-snug mb-2.5">
                       Cost Analysis &amp; Architectural Decisions in an End-to-End Streaming Data Engineering Project
                     </h3>
@@ -810,7 +780,7 @@
                   </div>
                 </div>
                 <div class="px-6 pb-6">
-                  <a href="https://www.linkedin.com/pulse/cost-analysis-architectural-decisions-end-to-end-streaming-elis%C3%A9-qqbgf/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-800">
+                  <a href="https://www.linkedin.com/pulse/cost-analysis-architectural-decisions-end-to-end-streaming-elis%C3%A9-qqbgf/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 hover:text-blue-800">
                     Read Publication →
                   </a>
                 </div>
@@ -822,7 +792,7 @@
                     <img src="./assets/aistudio/policy_7a5d9a50.jpg" alt="Reducing Energy Losses in Africa with Pragmatic AI: A Policy Brief" referrerPolicy="no-referrer" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" />
                   </div>
                   <div class="p-6">
-                    <p class="font-mono text-xs text-slate-500 mb-2">Policy Brief · AI &amp; Energy Policy · April 2025</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Policy Brief · AI &amp; Energy Policy · April 2025</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 leading-snug mb-2.5">
                       Reducing Energy Losses in Africa with Pragmatic AI: A Policy Brief
                     </h3>
@@ -832,8 +802,8 @@
                   </div>
                 </div>
                 <div class="px-6 pb-6">
-                  <a href="https://drive.google.com/file/d/1KZpPs8ioFr0GvdxoepiuU8xy61M6Ptzy/view?usp=sharing" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-800">
-                    Read Publication →
+                  <a href="https://drive.google.com/file/d/1KZpPs8ioFr0GvdxoepiuU8xy61M6Ptzy/view?usp=sharing" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 hover:text-blue-800">
+                    Read Policy Brief →
                   </a>
                 </div>
               </article>
@@ -844,7 +814,7 @@
                     <img src="./assets/aistudio/image_2307a84d.png" alt="Building a Local Geospatial Data Catalogue with OpenMetadata and PostGIS" referrerPolicy="no-referrer" class="w-full h-full object-contain bg-white p-2 transition-transform duration-300 group-hover:scale-[1.03]" />
                   </div>
                   <div class="p-6">
-                    <p class="font-mono text-xs text-slate-500 mb-2">Medium · GeoAI &amp; Data Governance · Medium Article</p>
+                    <p class="text-xs font-medium text-blue-700 mb-2">Medium · GeoAI &amp; Data Governance</p>
                     <h3 class="font-display text-lg font-semibold text-slate-900 leading-snug mb-2.5">
                       Building a Local Geospatial Data Catalogue with OpenMetadata and PostGIS
                     </h3>
@@ -854,8 +824,8 @@
                   </div>
                 </div>
                 <div class="px-6 pb-6">
-                  <a href="https://medium.com/@enshuti/building-a-local-geospatial-data-catalogue-with-openmetadata-and-postgis-1341c76a15d7" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-800">
-                    Read Publication →
+                  <a href="https://medium.com/@enshuti/building-a-local-geospatial-data-catalogue-with-openmetadata-and-postgis-1341c76a15d7" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 hover:text-blue-800">
+                    Read on Medium →
                   </a>
                 </div>
               </article>
@@ -868,30 +838,30 @@
           <div class="max-w-[1200px] mx-auto px-6">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
               <div class="lg:col-span-5">
-                <p class="text-xs font-mono text-blue-700 mb-2">Client &amp; Research Inquiries</p>
+                <p class="text-sm font-medium text-blue-700 mb-2">Get in Touch</p>
                 <h2 class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900 mb-4">
-                  Let’s build governed, reliable systems together.
+                  Let’s work together.
                 </h2>
-                <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-8">
-                  Available for consulting engagements, data governance architecture, geospatial analytics, and applied AI advisory across government, energy utilities, and development finance.
+                <p class="text-base text-slate-600 leading-relaxed mb-8">
+                  Have a project, research collaboration, or advisory inquiry in mind? Send a message using the form or reach me directly through the details below.
                 </p>
 
                 <div class="divide-y divide-slate-200 border-t border-b border-slate-200 mb-8">
                   <div class="py-4">
                     <p class="text-xs text-slate-500">Email</p>
-                    <a href="mailto:enshuti01@gmail.com" class="text-sm font-medium text-slate-900 hover:text-blue-700">enshuti01@gmail.com</a>
+                    <a href="mailto:enshuti01@gmail.com" class="text-base font-medium text-slate-900 hover:text-blue-700">enshuti01@gmail.com</a>
                   </div>
                   <div class="py-4">
                     <p class="text-xs text-slate-500">Phone</p>
-                    <a href="tel:+250785547693" class="text-sm font-medium text-slate-900 hover:text-blue-700 tabular-nums">+250 785 547 693</a>
+                    <a href="tel:+250785547693" class="text-base font-medium text-slate-900 hover:text-blue-700 tabular-nums">+250 785 547 693</a>
                   </div>
                   <div class="py-4">
                     <p class="text-xs text-slate-500">Location</p>
-                    <p class="text-sm font-medium text-slate-900">Kigali, Rwanda</p>
+                    <p class="text-base font-medium text-slate-900">Kigali, Rwanda</p>
                   </div>
                 </div>
 
-                <div class="flex flex-wrap items-center gap-5 text-xs font-semibold text-slate-700">
+                <div class="flex flex-wrap items-center gap-6 text-sm font-semibold text-slate-700">
                   <a href="https://www.linkedin.com/in/elise-nshuti/" target="_blank" rel="noreferrer" class="hover:text-blue-700">LinkedIn →</a>
                   <a href="https://github.com/nshutielise" target="_blank" rel="noreferrer" class="hover:text-blue-700">GitHub →</a>
                   <a href="https://medium.com/@enshuti" target="_blank" rel="noreferrer" class="hover:text-blue-700">Medium →</a>
@@ -899,19 +869,19 @@
               </div>
 
               <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
-                <div id="contact-success" class="hidden py-10 text-center max-w-md mx-auto">
-                  <svg class="w-10 h-10 text-emerald-600 mx-auto mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <div id="contact-success" class="hidden py-12 text-center max-w-md mx-auto">
+                  <svg class="w-11 h-11 text-emerald-600 mx-auto mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                     <polyline points="22 4 12 14.01 9 11.01"></polyline>
                   </svg>
-                  <h3 class="font-display text-2xl font-semibold text-slate-900 mb-2">Message Received</h3>
-                  <p class="text-sm text-slate-600 leading-relaxed mb-6">
-                    Thank you for reaching out. Your inquiry has been delivered and Elisé will respond shortly.
+                  <h3 class="font-display text-2xl font-semibold text-slate-900 mb-2">Message Sent</h3>
+                  <p class="text-base text-slate-600 leading-relaxed mb-6">
+                    Thank you for reaching out. Your inquiry has been delivered and I will get back to you shortly.
                   </p>
                   <button
                     id="contact-reset-btn"
                     type="button"
-                    class="px-5 py-2.5 text-xs font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors cursor-pointer"
+                    class="px-5 py-2.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors cursor-pointer"
                   >
                     Send Another Message
                   </button>
@@ -920,23 +890,23 @@
                 <form id="contact-form" action="https://formspree.io/f/maejwnvo" method="POST" class="space-y-5">
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
-                      <label for="contact-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Your Name</label>
-                      <input id="contact-name" type="text" name="name" required placeholder="Jane Doe" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700" />
+                      <label for="contact-name" class="block text-sm font-medium text-slate-800 mb-1.5">Your Name</label>
+                      <input id="contact-name" type="text" name="name" required placeholder="Jane Doe" class="w-full px-4 py-3 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700" />
                     </div>
                     <div>
-                      <label for="contact-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address</label>
-                      <input id="contact-email" type="email" name="email" required placeholder="you@organization.org" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700" />
+                      <label for="contact-email" class="block text-sm font-medium text-slate-800 mb-1.5">Email Address</label>
+                      <input id="contact-email" type="email" name="email" required placeholder="you@organization.org" class="w-full px-4 py-3 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700" />
                     </div>
                   </div>
 
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
-                      <label for="contact-org" class="block text-xs font-semibold text-slate-700 mb-1.5">Organization (Optional)</label>
-                      <input id="contact-org" type="text" name="organization" placeholder="Institution or company" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700" />
+                      <label for="contact-org" class="block text-sm font-medium text-slate-800 mb-1.5">Organization (Optional)</label>
+                      <input id="contact-org" type="text" name="organization" placeholder="Institution or company" class="w-full px-4 py-3 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700" />
                     </div>
                     <div>
-                      <label for="contact-topic" class="block text-xs font-semibold text-slate-700 mb-1.5">Engagement Focus</label>
-                      <select id="contact-topic" name="engagementType" class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700">
+                      <label for="contact-topic" class="block text-sm font-medium text-slate-800 mb-1.5">How Can I Help?</label>
+                      <select id="contact-topic" name="engagementType" class="w-full px-4 py-3 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700">
                         <option value="Data Architecture &amp; Engineering">Data Architecture &amp; Engineering</option>
                         <option value="Data Governance &amp; AI-Ready Data">Data Governance &amp; AI-Ready Data</option>
                         <option value="Geospatial Intelligence (GeoAI)">Geospatial Intelligence (GeoAI)</option>
@@ -947,20 +917,20 @@
                   </div>
 
                   <div>
-                    <label for="contact-message" class="block text-xs font-semibold text-slate-700 mb-1.5">Project Brief or Message</label>
-                    <textarea id="contact-message" name="message" rows="5" required placeholder="Share context on your data architecture, GeoAI, governance, or research goals..." class="w-full px-3.5 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700 resize-y"></textarea>
+                    <label for="contact-message" class="block text-sm font-medium text-slate-800 mb-1.5">Message</label>
+                    <textarea id="contact-message" name="message" rows="5" required placeholder="Tell me a little about your goals, timeline, or project..." class="w-full px-4 py-3 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-700 focus:border-blue-700 resize-y"></textarea>
                   </div>
 
-                  <p id="contact-error" class="hidden text-xs text-red-600"></p>
+                  <p id="contact-error" class="hidden text-sm text-red-600"></p>
 
-                  <div class="flex items-center justify-between gap-4 pt-1">
-                    <p class="text-xs text-slate-500">Direct delivery to enshuti01@gmail.com</p>
+                  <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                    <p class="text-xs text-slate-500">Delivered directly to enshuti01@gmail.com</p>
                     <button
                       id="contact-submit-btn"
                       type="submit"
                       class="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 disabled:opacity-60 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                     >
-                      Send Inquiry
+                      Send Message
                     </button>
                   </div>
                 </form>
@@ -971,9 +941,10 @@
       </main>
 
       <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
-        <div class="max-w-[1200px] mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-          <p>© <span id="footer-year">2026</span> Elisé Nshuti. Kigali, Rwanda.</p>
+        <div class="max-w-[1200px] mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+          <p>© <span id="footer-year">2026</span> Elisé Nshuti · Kigali, Rwanda</p>
           <div class="flex flex-wrap items-center gap-6">
+            <a href="#home" class="hover:text-white transition-colors">Back to top ↑</a>
             <a href="https://www.linkedin.com/in/elise-nshuti/" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">LinkedIn</a>
             <a href="https://github.com/nshutielise" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">GitHub</a>
             <a href="https://medium.com/@enshuti" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">Medium</a>
@@ -991,8 +962,8 @@
             <h3 id="cv-modal-title" class="font-display text-lg font-semibold text-slate-900">Elisé Nshuti — Latest CV</h3>
           </div>
           <div class="flex items-center gap-2">
-            <a href="./assets/aistudio/Elise_Nshuti_CV_M_decf0512.pdf" download="Elise_Nshuti_CV.pdf" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors whitespace-nowrap">Download PDF</a>
-            <a href="./assets/aistudio/Elise_Nshuti_CV_M_decf0512.pdf" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap">Open Tab</a>
+            <a href="./assets/aistudio/Elise_Nshuti_CV_M_decf0512.pdf" download="Elise_Nshuti_CV.pdf" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors whitespace-nowrap">Download PDF</a>
+            <a href="./assets/aistudio/Elise_Nshuti_CV_M_decf0512.pdf" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap">Open Tab</a>
             <button id="cv-modal-close" type="button" aria-label="Close CV preview" class="w-9 h-9 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100 flex items-center justify-center cursor-pointer">✕</button>
           </div>
         </div>
@@ -1007,7 +978,7 @@
       <div class="bg-white border border-slate-200 rounded-2xl max-w-4xl w-full overflow-hidden shadow-2xl">
         <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200">
           <div>
-            <p id="proj-modal-cat" class="text-xs font-mono text-slate-500"></p>
+            <p id="proj-modal-cat" class="text-xs font-medium text-blue-700"></p>
             <h3 id="proj-modal-title" class="font-display text-xl font-semibold text-slate-900"></h3>
           </div>
           <button id="proj-modal-close" type="button" aria-label="Close project preview" class="w-10 h-10 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100 flex items-center justify-center cursor-pointer">✕</button>
@@ -1016,11 +987,11 @@
           <img id="proj-modal-img" src="" alt="" referrerPolicy="no-referrer" class="w-full max-h-[60vh] object-contain" />
         </div>
         <div class="p-6 space-y-4">
-          <p id="proj-modal-summary" class="text-sm text-slate-700 leading-relaxed"></p>
+          <p id="proj-modal-summary" class="text-base text-slate-700 leading-relaxed"></p>
           <p id="proj-modal-stack" class="text-xs font-mono text-slate-500"></p>
           <div class="flex flex-wrap items-center gap-4 pt-2">
-            <a id="proj-modal-live" href="#" target="_blank" rel="noreferrer" class="hidden inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors">Open Live Dashboard →</a>
-            <a id="proj-modal-repo" href="#" target="_blank" rel="noreferrer" class="hidden inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors">View GitHub Code →</a>
+            <a id="proj-modal-live" href="#" target="_blank" rel="noreferrer" class="hidden inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-white bg-blue-700 hover:bg-blue-800 rounded-lg transition-colors">Open Live Dashboard →</a>
+            <a id="proj-modal-repo" href="#" target="_blank" rel="noreferrer" class="hidden inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors">View GitHub Code →</a>
           </div>
         </div>
       </div>
@@ -1030,6 +1001,30 @@
       (function () {
         var yearEl = document.getElementById('footer-year');
         if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+        // Scroll-Spy Navigation Highlight
+        var navLinks = document.querySelectorAll('[data-nav-link]');
+        var sections = ['about', 'experience', 'projects', 'writing', 'contact']
+          .map(function (id) { return document.getElementById(id); })
+          .filter(Boolean);
+
+        function updateActiveNav() {
+          var scrollY = window.scrollY + 140;
+          var activeId = '';
+          sections.forEach(function (sec) {
+            if (sec && sec.offsetTop <= scrollY) {
+              activeId = sec.id;
+            }
+          });
+          navLinks.forEach(function (link) {
+            var isMatch = link.getAttribute('href') === '#' + activeId;
+            link.classList.toggle('text-blue-700', isMatch);
+            link.classList.toggle('font-semibold', isMatch);
+            link.classList.toggle('text-slate-600', !isMatch);
+          });
+        }
+        window.addEventListener('scroll', updateActiveNav, { passive: true });
+        updateActiveNav();
 
         // Mobile Navigation Toggle
         var mobileBtn = document.getElementById('mobile-menu-btn');
@@ -1236,7 +1231,7 @@
               .finally(function () {
                 if (submitBtn) {
                   submitBtn.disabled = false;
-                  submitBtn.textContent = 'Send Inquiry';
+                  submitBtn.textContent = 'Send Message';
                 }
               });
           });
